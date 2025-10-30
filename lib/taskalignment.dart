@@ -9,7 +9,7 @@ class Taskalignment extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('Bayona_Task3'),),
+      appBar: AppBar(title: Text('Gica_Task3'),),
       body: Center(
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.baseline,
